@@ -23,7 +23,7 @@ const baseNavItems = [
   { name: 'Dashboard', shortName: 'Home', path: '/dashboard', icon: LayoutDashboard },
   { name: 'AI Skill Gap Analyzer', shortName: 'Gaps', path: '/gap-analysis', icon: GitCompare },
   { name: 'Smart Assessments', shortName: 'Tests', path: '/assessments', icon: Award },
-  { name: 'Coding Sandbox', shortName: 'Code', path: '/assessments/coding', icon: Terminal, badge: 'JS' },
+  { name: 'Coding Sandbox', shortName: 'Code', path: '/assessments/coding', icon: Terminal, badge: 'Lab' },
   { name: 'Courses & Roadmap', shortName: 'Courses', path: '/roadmap', icon: Map },
   { name: 'Study Material & Videos', shortName: 'Study', path: '/study-material', icon: BookOpen, badge: 'YT' },
   { name: 'Readiness Calculator', shortName: 'Score', path: '/readiness-calculator', icon: Calculator },

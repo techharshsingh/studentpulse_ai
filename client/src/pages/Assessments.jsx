@@ -108,9 +108,9 @@ export const Assessments = () => {
             <Terminal className="w-5 h-5" />
           </div>
           <div>
-            <h3 className="text-sm font-extrabold text-white">Interactive JavaScript & DSA Coding Sandbox</h3>
+            <h3 className="text-sm font-extrabold text-white">Role-Aligned Interactive Coding Sandbox</h3>
             <p className="text-xs text-slate-300 mt-0.5">
-              Solve classic interview coding challenges (Two Sum, Valid Parentheses, Kadane) and execute live unit test assertions in-browser.
+              Automatically adapts coding challenges to your Target Career Goal (Cybersecurity, Full Stack, Data/AI, DevOps, QA &amp; Core SDE) with live unit test assertions.
             </p>
           </div>
         </div>
